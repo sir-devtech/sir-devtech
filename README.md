@@ -39,7 +39,7 @@ ERP para pet shop: PDV, estoque, contas a pagar, dashboard financeiro e agenda d
 <td width="50%" valign="top">
 <a href="https://play.google.com/store/apps/details?id=com.sirtech.shardspire"><img src="assets/card-shardspire.jpg" alt="Batalha no Shardspire" width="100%"></a>
 
-**Shardspire**
+**Shardspire** · `em produção`
 
 Tower defense 3D que fiz em Unity. No Duelo, os dois jogadores recebem a mesma horda e mandam monstros para o tabuleiro do outro. Tem Ranqueada online, progresso na nuvem, compras no app e versões em português, inglês e espanhol.
 

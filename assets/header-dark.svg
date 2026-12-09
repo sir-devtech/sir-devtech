@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="300" viewBox="0 0 840 300" role="img" aria-label="Moisés Santos de Oliveira, desenvolvedor full stack. Sir Pet e SirBarber em produção, Shardspire em acesso antecipado na Google Play, SirTech Manager open source.">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="300" viewBox="0 0 840 300" role="img" aria-label="Moisés Santos de Oliveira, desenvolvedor full stack. Sir Pet, SirBarber e Shardspire em produção, SirTech Manager open source.">
 <style>
 text{font:14px ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
 .nm{font:700 19px ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
@@ -18,7 +18,7 @@ text{font:14px ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',mono
 <g class="l" style="animation-delay:0.30s"><text x="24" y="72"><tspan fill="#00c8ff">moises@sirtech</tspan><tspan fill="#8b949e">:</tspan><tspan fill="#7ee787">~</tspan><tspan fill="#8b949e">$ </tspan><tspan fill="#e6edf3">./status.sh --prod</tspan></text></g>
 <g class="l" style="animation-delay:1.00s"><text x="40" y="102" fill="#e6edf3">sir-pet</text><text x="190" y="102" fill="#8b949e">erp · django · postgres</text><circle cx="566" cy="98" r="4.5" fill="#3fb950" class="dot"/><text x="580" y="102" fill="#3fb950">em produção</text></g>
 <g class="l" style="animation-delay:1.35s"><text x="40" y="126" fill="#e6edf3">sirbarber</text><text x="190" y="126" fill="#8b949e">saas · node · react · asaas</text><circle cx="566" cy="122" r="4.5" fill="#3fb950" class="dot"/><text x="580" y="126" fill="#3fb950">em produção</text></g>
-<g class="l" style="animation-delay:1.70s"><text x="40" y="150" fill="#e6edf3">shardspire</text><text x="190" y="150" fill="#8b949e">unity · c# · google play</text><circle cx="566" cy="146" r="4.5" fill="#d29922" class="dot"/><text x="580" y="150" fill="#d29922">acesso antecipado</text></g>
+<g class="l" style="animation-delay:1.70s"><text x="40" y="150" fill="#e6edf3">shardspire</text><text x="190" y="150" fill="#8b949e">unity · c# · google play</text><circle cx="566" cy="146" r="4.5" fill="#3fb950" class="dot"/><text x="580" y="150" fill="#3fb950">em produção</text></g>
 <g class="l" style="animation-delay:2.05s"><text x="40" y="174" fill="#e6edf3">sirtech-mgr</text><text x="190" y="174" fill="#8b949e">java · spring · angular</text><circle cx="566" cy="170" r="4.5" fill="#58a6ff" class="dot"/><text x="580" y="174" fill="#58a6ff">open source</text></g>
 <g class="l" style="animation-delay:2.80s"><text x="24" y="212"><tspan fill="#00c8ff">moises@sirtech</tspan><tspan fill="#8b949e">:</tspan><tspan fill="#7ee787">~</tspan><tspan fill="#8b949e">$ </tspan><tspan fill="#e6edf3">whoami</tspan></text></g>
 <g class="l" style="animation-delay:3.50s"><text x="24" y="246" class="nm" fill="#ffffff">Moisés Santos de Oliveira</text><text x="370" y="246" fill="#8b949e">desenvolvedor full stack · São Roque, SP</text></g>
